@@ -1,0 +1,1 @@
+Using regular expressions to extract atom coordinates from a PDB file and calculate the maximum distance between any two atoms in chain A.
